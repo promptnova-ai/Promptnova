@@ -1,5 +1,32 @@
 [
   {
+    "slug": "2026-11-24-los-mejores-prompts-ia-para-redactar-emails-profesionales.html",
+    "title": "Los mejores prompts IA para redactar emails profesionales",
+    "description": "Descubre prompts listos para crear emails profesionales con IA, ejemplos, casos prácticos y checklist para mejorar tu comunicación escrita.",
+    "date": "2026-11-24",
+    "tags": [
+      "IA",
+      "email profesional",
+      "prompt engineering",
+      "productividad"
+    ],
+    "readingTime": 5,
+    "category": "trabajo",
+    "prompts": [
+      "Escribe un email de presentación para un servicio de consultoría de transformación digital dirigido a una empresa de retail de 200 empleados. Usa un tono profesional pero cercano, incluye una propuesta de valor clara y una llamada a la acción para agendar una reunión de 30 minutos. Mantén el mensaje en menos de 200 palabras.",
+      "Genera una respuesta a una solicitud de información sobre nuestro software de gestión de proyectos. Resalta las funcionalidades clave, adjunta enlaces a la documentación y ofrece una demo gratuita. El email debe ser conciso, con viñetas para los puntos principales.",
+      "Redacta un email de seguimiento después de una reunión de 45 minutos con el director de marketing. Resume los acuerdos, incluye los próximos pasos y un calendario de entregas. Cierra con un agradecimiento y una frase que fomente la colaboración continua.",
+      "Escribe un comunicado interno para todos los empleados anunciando la nueva política de trabajo híbrido. Explica los motivos, los beneficios y los procedimientos para solicitar días presenciales. Usa un tono informativo y empático.",
+      "Redacta un email para rechazar una propuesta de colaboración sin cerrar la puerta a futuras oportunidades. Agradece el tiempo invertido, explica brevemente la razón del rechazo y sugiere una posible revisión en el próximo trimestre.",
+      "Genera un email solicitando feedback sobre el último proyecto entregado. Incluye preguntas específicas sobre calidad, plazos y comunicación, y ofrece un pequeño incentivo (descuento del 5% en la próxima factura) por completar la encuesta.",
+      "Redacta un email de agradecimiento a un candidato que completó una entrevista para el puesto de analista de datos. Menciona un punto destacado de la entrevista, indica los siguientes pasos y el plazo estimado para la decisión.",
+      "Escribe un email recordatorio amigable para un cliente que tiene una factura vencida de $2,500. Señala la fecha de vencimiento, ofrece opciones de pago y menciona una posible penalización después de 10 días. Mantén un tono respetuoso y profesional.",
+      "Redacta un email dirigido a Laura Martínez de Acme Corp para presentar una propuesta de automatización de procesos que reduzca los tiempos en un 30% en 3 meses. Incluye una breve descripción del enfoque, beneficios económicos y una llamada a la acción para programar una demo de 20 minutos. Mantén el tono profesional y conciso, menos de 250 palabras.",
+      "Estimada Laura Martínez,\n\nMe complace presentar nuestra propuesta para automatizar los procesos clave de Acme Corp, con el objetivo de reducir los tiempos de ejecución en un 30% durante los próximos tres meses. Nuestro enfoque combina RPA y análisis de datos para identificar cuellos de botella y aplicar soluciones a medida, lo que se traduce en ahorros estimados de $150,000 al año.\n\nNos gustaría programar una demo de 20 minutos para mostrarle cómo funciona la solución y responder a sus preguntas. ¿Le resultaría conveniente el miércoles 6 de junio a las 10:00 h?\n\nQuedo a su disposición para cualquier consulta.\n\nUn cordial saludo,\n[Tu Nombre]\n[Cargo]\n[Empresa]\n[Teléfono]\n[Email]"
+    ],
+    "topic": "Los mejores prompts para escribir emails profesionales con IA"
+  },
+  {
     "slug": "2026-11-21-como-usar-chatgpt-para-crear-un-curso-online-desde-cero.html",
     "title": "Cómo usar ChatGPT para crear un curso online desde cero",
     "description": "Aprende paso a paso a diseñar, escribir y validar un curso online usando ChatGPT, con ejemplos de prompts y checklist accionable.",
@@ -2088,25 +2115,5 @@
     ],
     "topic": "Los 10 prompts que dominan el marketing digital",
     "wordCount": 653
-  },
-  {
-    "slug": "2026-08-21-domina-chatgpt-en-tu-trabajo-diario-guia-practica.html",
-    "title": "Domina ChatGPT en tu trabajo diario: guía práctica",
-    "description": "Aprende a usar ChatGPT para ser más productivo en tu día a día laboral con trucos, ejemplos y prompts listos para copiar.",
-    "date": "2026-08-21",
-    "tags": [
-      "ChatGPT",
-      "productividad",
-      "IA"
-    ],
-    "readingTime": 3,
-    "category": "trabajo",
-    "prompts": [
-      "Escribe un correo breve a mi cliente explicando el retraso del proyecto y proponiendo una nueva fecha de entrega.",
-      "Genera una lista de 5 ideas creativas para una campaña de marketing en redes sociales sobre un nuevo producto ecológico.",
-      "Resume el siguiente artículo de 1500 palabras en tres párrafos, resaltando los hallazgos principales y las conclusiones."
-    ],
-    "topic": "Domina ChatGPT en tu trabajo diario: guía práctica",
-    "wordCount": 499
   }
 ]
