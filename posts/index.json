@@ -1,5 +1,30 @@
 [
   {
+    "slug": "2026-11-28-como-crear-prompts-que-nunca-fallan-guia-practica-paso-a-pas.html",
+    "title": "Cómo crear prompts que nunca fallan: guía práctica paso a paso",
+    "description": "Aprende a redactar prompts infalibles para IA con ejemplos listos, checklist y consejos para evitar errores comunes. Mejora la calidad de tus resultados.",
+    "date": "2026-11-28",
+    "tags": [
+      "prompt engineering",
+      "IA",
+      "productividad"
+    ],
+    "readingTime": 5,
+    "category": "trabajo",
+    "prompts": [
+      "#1 – Generar una lista de ideas de contenido SEO\nObjetivo: obtener 10 ideas de blog con título, palabra clave principal y meta descripción.\nPrompt:\n\"Genera 10 ideas de artículos para un blog de marketing digital. Cada idea debe incluir:\n- Título (máx. 60 caracteres)\n- Palabra clave principal\n- Meta descripción de 150 caracteres.\nDevuelve el resultado en formato JSON con la clave 'ideas'.\"",
+      "#2 – Resumir un artículo largo\nObjetivo: obtener un resumen de 3 párrafos, manteniendo tono profesional.\nPrompt:\n\"Resume el siguiente texto en tres párrafos, conservando el tono académico y resaltando los puntos clave. No incluyas opiniones personales.\n---\n[texto del artículo]\n---\"",
+      "#3 – Crear un plan de proyecto en tabla\nObjetivo: obtener una tabla Markdown con fases, entregables y responsables.\nPrompt:\n\"Elabora un plan de proyecto para lanzar una aplicación móvil. Incluye columnas: Fase, Entregable, Responsable, Duración estimada. Presenta la tabla en formato Markdown.\"",
+      "#4 – Redactar un correo de seguimiento\nObjetivo: email breve, tono cordial, llamado a la acción claro.\nPrompt:\n\"Redacta un correo de seguimiento para un cliente que mostró interés en nuestro servicio de consultoría. El mensaje debe incluir:\n- Agradecimiento\n- Recordatorio del beneficio principal\n- Propuesta de reunión de 15 minutos\n- Firma con nombre y cargo.\nMantén el texto bajo 150 palabras.\"",
+      "#5 – Generar código de ejemplo en Python\nObjetivo: script que lea un CSV y calcule la media de una columna.\nPrompt:\n\"Escribe un script en Python 3 que:\n1. Abra un archivo CSV llamado 'datos.csv'.\n2. Lea la columna 'valor' y calcule su media.\n3. Imprima el resultado con dos decimales.\nIncluye manejo básico de errores y usa la librería pandas.\"",
+      "#6 – Crear un guion para video corto\nObjetivo: guion de 60 segundos para TikTok sobre IA generativa.\nPrompt:\n\"Escribe un guion de 60 segundos para un video de TikTok que explique qué es la IA generativa. Usa un estilo dinámico, incluye una llamada a seguir la cuenta y sugiere una visualización simple. Divide el guion en bloques de \"Escena\" y \"Diálogo\".\"",
+      "#7 – Elaborar criterios de evaluación\nObjetivo: tabla con criterios y pesos para un proyecto de datos.\nPrompt:\n\"Crea una tabla Markdown con criterios de evaluación para un proyecto de análisis de datos. Incluye columnas: Criterio, Descripción, Peso (%). Proporciona al menos cinco criterios y asegura que la suma de los pesos sea 100.\"",
+      "#8 – Simular una entrevista de trabajo\nObjetivo: lista de preguntas y respuestas modelo para un puesto de Product Manager.\nPrompt:\n\"Simula una entrevista de trabajo para el puesto de Product Manager. Genera 8 preguntas típicas y, bajo cada una, una respuesta modelo de 2-3 frases. Presenta el contenido como una lista numerada.\"",
+      "\"Eres un experto en prompt engineering. Redacta una guía de 800 palabras para marketers que quieran crear prompts efectivos. La guía debe incluir:\n- Introducción breve\n- Principios clave\n- 5 ejemplos de prompts con explicación\n- Checklist accionable\n- Referencias reales.\nFormato: Markdown con encabezados, listas y bloques de código.\""
+    ],
+    "topic": "Cómo escribir prompts que nunca fallan"
+  },
+  {
     "slug": "2026-11-24-los-mejores-prompts-ia-para-redactar-emails-profesionales.html",
     "title": "Los mejores prompts IA para redactar emails profesionales",
     "description": "Descubre prompts listos para crear emails profesionales con IA, ejemplos, casos prácticos y checklist para mejorar tu comunicación escrita.",
@@ -2088,32 +2113,5 @@
     ],
     "topic": "Prompts avanzados para crear contenido viral en redes sociales",
     "wordCount": 770
-  },
-  {
-    "slug": "2026-08-21-los-10-prompts-que-dominan-el-marketing-digital.html",
-    "title": "Los 10 prompts que dominan el marketing digital",
-    "description": "Descubre los prompts más usados por expertos en marketing para crear campañas efectivas y contenido persuasivo en IA.",
-    "date": "2026-08-21",
-    "tags": [
-      "marketing",
-      "prompt engineering",
-      "inteligencia artificial"
-    ],
-    "readingTime": 4,
-    "category": "marketing",
-    "prompts": [
-      "Genera diez ideas de contenido para Instagram sobre tendencias de moda sostenible, con un tono cercano y llamado a la acción.",
-      "Escribe un anuncio de 30 caracteres para Facebook Ads que promocione un curso de fotografía online, resaltando \"aprende en 7 días\" y un 20% de descuento.",
-      "Redacta una descripción de 150 palabras para una mochila de cuero vegano, destacando durabilidad, estilo urbano y garantía de 2 años.",
-      "Escribe un guion de 45 segundos para TikTok que explique cómo usar un filtro de Instagram para aumentar la visibilidad de una tienda online.",
-      "Analiza los siguientes resultados de campaña (CTR 2.5%, CPC $0.45, conversiones 120) y sugiere tres mejoras para reducir el CPC en un 15%.",
-      "Genera una línea de asunto para una newsletter de ecommerce dirigida a clientes que compraron zapatillas el mes pasado, con enfoque en \"nuevos colores\".",
-      "Propón una estructura de encabezados (H1, H2, H3) y una lista de palabras clave para un artículo sobre \"marketing de contenidos para startups\".",
-      "Diseña un calendario de contenidos para Instagram y LinkedIn durante 4 semanas, con temática semanal: branding, publicidad paga, email marketing y analítica.",
-      "Escribe tres testimonios de 2‑3 frases para un software de gestión de proyectos, resaltando facilidad de uso, ahorro de tiempo y soporte excelente.",
-      "Formula cinco preguntas cortas para una encuesta NPS dirigida a usuarios de una app de meditación, enfocadas en usabilidad y valor percibido."
-    ],
-    "topic": "Los 10 prompts que dominan el marketing digital",
-    "wordCount": 653
   }
 ]
