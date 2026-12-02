@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-12-02-automatiza-tu-negocio-con-prompts-inteligentes-y-ahorra-tiem.html",
+    "title": "Automatiza tu negocio con prompts inteligentes y ahorra tiempo",
+    "description": "Descubre cómo usar prompts de IA para automatizar procesos, ejemplos listos y una guía práctica paso a paso para tu empresa.",
+    "date": "2026-12-02",
+    "tags": [
+      "automatización",
+      "IA",
+      "prompt engineering",
+      "negocios"
+    ],
+    "readingTime": 5,
+    "category": "emprendimiento",
+    "prompts": [
+      "\"Eres un asistente de soporte para una tienda de ropa online. Responde de forma breve y amigable a la siguiente pregunta: {{pregunta_del_cliente}}. Usa un tono profesional y menciona la política de devoluciones cuando sea pertinente.\"",
+      "\"Redacta una descripción persuasiva de 150 palabras para un smartwatch que tenga las siguientes características: pantalla AMOLED de 1.5\", batería de 48h, resistencia al agua 5ATM, monitor de frecuencia cardíaca y GPS integrado. Incluye un llamado a la acción al final.\"",
+      "\"Resume en 5 frases los puntos clave del siguiente informe trimestral: {{texto_del_informe}}. Destaca ingresos, margen bruto, variación respecto al trimestre anterior y riesgos principales.\"",
+      "\"Clasifica el siguiente ticket de soporte en una de estas categorías: Facturación, Técnico, Envío, Devolución. Ticket: {{texto_del_ticket}}. Devuelve solo la categoría en mayúsculas.\"",
+      "\"Proponme 10 títulos atractivos para artículos de blog dirigidos a emprendedores que quieren digitalizar sus procesos. Cada título debe incluir una palabra clave relacionada con IA o automatización.\"",
+      "\"Revisa el siguiente texto de política de privacidad y señala si falta alguna referencia a la normativa GDPR: {{texto_de_politica}}. Lista los apartados que requieren ajuste.\"",
+      "\"A partir de los datos siguientes, genera un reporte diario con los siguientes campos: total ventas, número de transacciones, producto más vendido y porcentaje de crecimiento respecto al día anterior. Datos: {{json_de_ventas}}.\"",
+      "\"Escribe una guía de onboarding de una semana para un analista de datos junior en una startup de fintech. Incluye objetivos diarios, recursos de aprendizaje y tareas prácticas.\"",
+      "// Paso 1 – Extracción\n\"Convierte el siguiente CSV en un array JSON con los campos: cliente, importe, fecha. CSV: {{csv}}\"\n\n// Paso 2 – Texto de factura\n\"Redacta una factura profesional en markdown para el cliente {{cliente}} con importe {{importe}} euros, fecha {{fecha}}. Incluye número de factura aleatorio y datos de pago.\" \n\n// Paso 3 – Conversión y envío\n\"Transforma el markdown anterior a PDF y envíalo a {{email}} con asunto 'Factura {{numero}}' y cuerpo 'Adjunta tu factura mensual'.\""
+    ],
+    "topic": "Automatiza tu negocio con prompts inteligentes"
+  },
+  {
     "slug": "2026-11-28-como-crear-prompts-que-nunca-fallan-guia-practica-paso-a-pas.html",
     "title": "Cómo crear prompts que nunca fallan: guía práctica paso a paso",
     "description": "Aprende a redactar prompts infalibles para IA con ejemplos listos, checklist y consejos para evitar errores comunes. Mejora la calidad de tus resultados.",
@@ -2093,25 +2119,5 @@
     ],
     "topic": "Cómo usar ChatGPT para crear un curso online desde cero",
     "wordCount": 618
-  },
-  {
-    "slug": "2026-08-21-prompts-avanzados-para-crear-contenido-viral-en-redes-social.html",
-    "title": "Prompts avanzados para crear contenido viral en redes sociales",
-    "description": "Descubre cómo diseñar prompts de IA que generen posts virales, con técnicas, ejemplos y trucos probados para Instagram, TikTok y más.",
-    "date": "2026-08-21",
-    "tags": [
-      "IA",
-      "prompt engineering",
-      "marketing digital"
-    ],
-    "readingTime": 4,
-    "category": "marketing",
-    "prompts": [
-      "Prompt 1 – Reel de TikTok sobre tendencias de moda\n\n\"Actúa como un creador de contenido en TikTok especializado en moda urbana. Genera un guion de 15 segundos que:\n1. Introduzca la tendencia del \"color neon\" con una frase impactante.\n2. Proponga tres outfits rápidos usando emojis para cada pieza.\n3. Termine con una llamada a la acción que invite a usar el hashtag #NeonChallenge.\nUtiliza un tono juvenil, humorístico y con ritmo acelerado. Incluye dos sugerencias de música viral del momento.\"",
-      "Prompt 2 – Carrusel de Instagram para una marca de café\n\n\"Eres un copywriter de Instagram para una cafetería artesanal. Crea una serie de 5 diapositivas que:\n- Diapositiva 1: Hook que mencione el aroma del café recién molido.\n- Diapositiva 2: Beneficio salud del café de origen único.\n- Diapositiva 3: Historia breve del proceso de tostado.\n- Diapositiva 4: Testimonio de un cliente usando una cita real.\n- Diapositiva 5: CTA que ofrezca un código de descuento del 15%.\nMantén un tono cálido, cercano y añade emojis de taza y hoja de café. Cada texto no debe superar 40 palabras.\"",
-      "Prompt 3 – Hilo de Twitter sobre productividad\n\n\"Simula a un experto en productividad que escribe un hilo de 8 tuits para profesionales que trabajan remoto. Cada tuit debe:\n- Incluir un consejo accionable.\n- Contener un dato estadístico reciente.\n- Finalizar con un emoji que refuerce la emoción.\nAl final del hilo, agrega un tuit que invite a seguir la cuenta para más tips. Usa un estilo conciso, directo y ligeramente humorístico.\""
-    ],
-    "topic": "Prompts avanzados para crear contenido viral en redes sociales",
-    "wordCount": 770
   }
 ]
