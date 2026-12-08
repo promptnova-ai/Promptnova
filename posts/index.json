@@ -1,5 +1,30 @@
 [
   {
+    "slug": "2026-12-08-prompts-creativos-para-disenadores-graficos-inspira-y-transf.html",
+    "title": "Prompts creativos para diseñadores gráficos: inspira y transforma",
+    "description": "Descubre prompts innovadores para generar conceptos visuales, estilos y composiciones que potencien tu trabajo como diseñador gráfico.",
+    "date": "2026-12-08",
+    "tags": [
+      "diseño gráfico",
+      "prompt engineering",
+      "IA creativa"
+    ],
+    "readingTime": 5,
+    "category": "general",
+    "prompts": [
+      "Prompt: \"Genera una ilustración de portada para un álbum de música electrónica inspirado en el art déco de los años 20, con líneas geométricas, paleta de tonos dorados y azul marino, y tipografía sans‑serif moderna.\"",
+      "Prompt: \"Crea cinco versiones de una infografía sobre reciclaje, cada una con una composición distinta: cuadrícula, radial, jerarquía en Z, estilo magazine y estilo minimalista. Usa colores verdes y neutros, y mantiene iconografía plana.\"",
+      "Prompt: \"Diseña una portada de libro que combine la estética cyberpunk con el arte tradicional japonés ukiyo‑e, incorporando neones rosados y una figura samurái en pose dinámica.\"",
+      "Prompt: \"Propón una paleta de 5 colores para una campaña de turismo de aventura en Patagonia, inspirada en los atardeceres andinos, los glaciares y la vegetación de la estepa. Incluye códigos HEX y una breve descripción de cada tono.\"",
+      "Prompt: \"Diseña una tipografía sans‑serif de 5 caracteres (A, B, C, D, E) que transmita una sensación de movimiento y fluidez, inspirada en las olas del mar. Cada letra debe incluir una variante condensada y una expandida.\"",
+      "Prompt: \"Crea un moodboard textual para una campaña de moda sostenible dirigida a millennials, con palabras clave, emojis y referencias a materiales reciclados, colores tierra y estética minimalista.\"",
+      "Prompt: \"Muestra cómo quedaría una tarjeta de presentación de 300 g/m² con acabado mate, impresión a cuatro colores y relieve en el logotipo, bajo luz natural y bajo luz fluorescente.\"",
+      "Prompt: \"Crea un set de 8 iconos lineales de 64 px para una aplicación de finanzas personales, con trazos de 2 px, estilo flat, colores #2A9D8F y #E9C46A, y una estética minimalista.\"",
+      "Prompt: \"Diseña un cartel A3 para un festival de música indie llamado 'Echoes', inspirado en la estética de los años 90, con tipografía grunge, colores neón rosa y verde, y una composición que centre la fecha en la parte inferior. Genera tres variantes con diferentes disposiciones de los elementos principales.\""
+    ],
+    "topic": "Los prompts más creativos para diseñadores gráficos"
+  },
+  {
     "slug": "2026-12-05-prompts-avanzados-para-crear-contenido-viral-en-redes-social.html",
     "title": "Prompts avanzados para crear contenido viral en redes sociales",
     "description": "Aprende a diseñar prompts de IA que potencien la viralidad en TikTok, Instagram y Twitter, con ejemplos, checklist y casos reales.",
@@ -2099,26 +2124,5 @@
     ],
     "topic": "Prompts creativos para diseñadores gráficos: potencia tu arte IA",
     "wordCount": 521
-  },
-  {
-    "slug": "2026-08-22-ia-para-seo-prompts-que-impulsan-tu-posicionamiento.html",
-    "title": "IA para SEO: Prompts que impulsan tu posicionamiento",
-    "description": "Descubre cómo usar la IA para crear prompts SEO que mejoran tu ranking, atraen tráfico y convierten lectores en clientes.",
-    "date": "2026-08-22",
-    "tags": [
-      "IA",
-      "SEO",
-      "prompts",
-      "marketing digital"
-    ],
-    "readingTime": 3,
-    "category": "marketing",
-    "prompts": [
-      "Prompt: \"Genera una tabla con 15 palabras clave de cola larga para un blog sobre jardinería urbana, incluye volumen mensual y dificultad SEO\".",
-      "Prompt: \"Escribe un artículo de 800 palabras sobre los beneficios de la energía solar para hogares, con introducción, 3 secciones (economía, medio ambiente, instalación) y conclusión. Incluye al menos 3 palabras clave: energía solar, ahorro eléctrico, paneles fotovoltaicos\".",
-      "Prompt: \"Crea 5 variantes de título SEO (máximo 60 caracteres) y 5 descripciones meta (máximo 155 caracteres) para un artículo sobre recetas veganas rápidas, incluye la palabra clave principal 'recetas veganas fáciles'\"."
-    ],
-    "topic": "IA para SEO: Prompts que impulsan tu posicionamiento",
-    "wordCount": 514
   }
 ]
