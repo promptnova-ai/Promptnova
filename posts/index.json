@@ -1,5 +1,30 @@
 [
   {
+    "slug": "2026-12-12-como-usar-ia-para-generar-ideas-de-negocio-en-minutos.html",
+    "title": "Cómo usar IA para generar ideas de negocio en minutos",
+    "description": "Descubre paso a paso cómo la inteligencia artificial te permite crear ideas de negocio en minutos, con prompts listos, ejemplos y checklist práctico.",
+    "date": "2026-12-12",
+    "tags": [
+      "IA",
+      "ideas de negocio",
+      "prompt engineering",
+      "emprendimiento"
+    ],
+    "readingTime": 5,
+    "category": "emprendimiento",
+    "prompts": [
+      "Genera 10 ideas de negocio basadas en tendencias de e‑commerce en España para 2024. Incluye una frase de propuesta de valor y un posible modelo de monetización.",
+      "Propón 5 modelos de negocio SaaS dirigidos a pequeñas agencias de marketing que necesiten automatizar la gestión de campañas.",
+      "Describe una propuesta de valor para una aplicación móvil que conecte a freelancers con startups en fase seed. Añade tres características clave y una estrategia de adquisición de usuarios.",
+      "Sugiere nichos poco explotados en el sector de la salud mental online, enfocándote en usuarios de 25‑40 años en Latinoamérica. Proporciona datos de búsqueda aproximados.",
+      "Diseña un plan de monetización para una plataforma de cursos de IA dirigida a profesionales de recursos humanos. Incluye precios, paquetes y posibles partners.",
+      "Evalúa la viabilidad de una idea de marketplace de productos locales usando criterios de mercado, competencia y escalabilidad. Asigna una puntuación del 1 al 10 a cada criterio.",
+      "Genera 7 ideas de negocio que ayuden a pequeños comercios de alimentos artesanales a reducir pérdidas por caducidad. Incluye propuesta de valor y modelo de ingresos.",
+      "Detalla el flujo de usuario para la solución anterior: registro, carga de productos, generación de alertas y panel de estadísticas."
+    ],
+    "topic": "Cómo usar la IA para generar ideas de negocio en minutos"
+  },
+  {
     "slug": "2026-12-08-prompts-creativos-para-disenadores-graficos-inspira-y-transf.html",
     "title": "Prompts creativos para diseñadores gráficos: inspira y transforma",
     "description": "Descubre prompts innovadores para generar conceptos visuales, estilos y composiciones que potencien tu trabajo como diseñador gráfico.",
@@ -2104,25 +2129,5 @@
     ],
     "topic": "Aprende cualquier tema 10x más rápido con prompts inteligentes",
     "wordCount": 644
-  },
-  {
-    "slug": "2026-08-22-prompts-creativos-para-disenadores-graficos-potencia-tu-arte.html",
-    "title": "Prompts creativos para diseñadores gráficos: potencia tu arte IA",
-    "description": "Descubre los mejores prompts de IA para diseñadores gráficos, ejemplos listos para copiar y potenciar tu creatividad visual al máximo.",
-    "date": "2026-08-22",
-    "tags": [
-      "diseño",
-      "prompt-creative",
-      "IA"
-    ],
-    "readingTime": 3,
-    "category": "general",
-    "prompts": [
-      "/imagine prompt: un cartel retro de los años 80 con colores neón, estilo cyberpunk, tipografía bold, para una campaña de música electrónica",
-      "/imagine prompt: set de 20 iconos vectoriales minimalistas, línea simple, tonos azul marino y verde lima, estilo flat, orientado a una aplicación de finanzas personales",
-      "/imagine prompt: portada de libro de ciencia ficción, astronauta flotando sobre una ciudad líquida, colores púrpura y oro, toque surrealista, composición dramática"
-    ],
-    "topic": "Prompts creativos para diseñadores gráficos: potencia tu arte IA",
-    "wordCount": 521
   }
 ]
