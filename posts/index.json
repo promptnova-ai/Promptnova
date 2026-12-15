@@ -1,5 +1,33 @@
 [
   {
+    "slug": "2026-12-15-los-10-prompts-imprescindibles-para-expertos-en-marketing-di.html",
+    "title": "Los 10 prompts imprescindibles para expertos en marketing digital",
+    "description": "Descubre los 10 prompts que todo profesional del marketing debe dominar para crear copy, segmentar audiencias y optimizar campañas con IA.",
+    "date": "2026-12-15",
+    "tags": [
+      "marketing",
+      "prompt engineering",
+      "IA",
+      "copywriting",
+      "automatización"
+    ],
+    "readingTime": 5,
+    "category": "marketing",
+    "prompts": [
+      "\"Genera 10 ideas de artículos de blog para una audiencia de profesionales de recursos humanos interesados en la transformación digital, con un enfoque en la adopción de herramientas de IA. Cada idea debe incluir un título atractivo y una breve descripción de 2‑3 frases.\"",
+      "\"Escribe tres versiones de texto publicitario de 125 caracteres para un anuncio de Facebook que promocione una herramienta SaaS de gestión de proyectos. Destaca la facilidad de uso, la integración con Slack y la prueba gratuita de 14 días.\"",
+      "\"Con base en los siguientes datos: edad 28‑35, ingresos $40k‑$60k, vive en ciudades medianas, usa Instagram y LinkedIn, busca mejorar su productividad. Genera una buyer persona completa con nombre, ocupación, metas, retos y canales de comunicación preferidos.\"",
+      "\"Propón cinco asuntos de email de máximo 50 caracteres para una campaña de reactivación dirigida a usuarios que no han interactuado en los últimos 90 días. Incluye al menos una variante con emoji y otra con sentido de urgencia.\"",
+      "\"Resume los siguientes 20 comentarios de clientes sobre nuestro nuevo chatbot, identifica los tres problemas más frecuentes y sugiere una solución práctica para cada uno. Mantén el tono profesional y conciso.\"",
+      "\"Redacta una propuesta de valor de 2‑3 frases para una plataforma de e‑learning que usa IA para personalizar la ruta de aprendizaje. Enfócate en el ahorro de tiempo, la mejora del rendimiento y la facilidad de integración con LMS existentes.\"",
+      "\"Crea un calendario de publicaciones para Instagram y LinkedIn durante los próximos 30 días para una startup de fintech. Cada día debe incluir el tipo de contenido (imagen, carrusel, artículo), tema, objetivo (educar, generar leads, fidelizar) y un copy breve.\"",
+      "\"Escribe un guion de 60 segundos para un video promocional de una app de finanzas personales. El guion debe incluir: hook inicial de 5 segundos, tres beneficios principales y un llamado a la acción al final. Usa un tono cercano y motivador.\"",
+      "\"Proporciona una tabla con 15 palabras clave relacionadas con 'software de gestión de inventario', indicando el volumen de búsqueda mensual (US), la dificultad SEO (escala 0‑100) y un ejemplo de título SEO para cada una.\"",
+      "\"Escribe una respuesta amable y empática a un cliente que ha recibido un producto dañado. La respuesta debe disculparse, ofrecer un reemplazo gratuito y proporcionar un código de descuento del 10 % para su próxima compra.\""
+    ],
+    "topic": "Los 10 prompts más usados por expertos en marketing"
+  },
+  {
     "slug": "2026-12-12-como-usar-ia-para-generar-ideas-de-negocio-en-minutos.html",
     "title": "Cómo usar IA para generar ideas de negocio en minutos",
     "description": "Descubre paso a paso cómo la inteligencia artificial te permite crear ideas de negocio en minutos, con prompts listos, ejemplos y checklist práctico.",
@@ -2108,26 +2136,5 @@
     ],
     "topic": "Construye tu propio asistente personal con ChatGPT y prompts",
     "wordCount": 613
-  },
-  {
-    "slug": "2026-08-23-aprende-cualquier-tema-10x-mas-rapido-con-prompts-inteligent.html",
-    "title": "Aprende cualquier tema 10x más rápido con prompts inteligentes",
-    "description": "Descubre cómo usar prompts de IA para aprender cualquier tema diez veces más rápido, con ejemplos prácticos y técnicas probadas.",
-    "date": "2026-08-23",
-    "tags": [
-      "IA",
-      "prompts",
-      "aprendizaje rápido"
-    ],
-    "readingTime": 4,
-    "category": "general",
-    "prompts": [
-      "\"Actúa como un experto en [área de estudio]. Explícame los conceptos clave de [tema] en no más de 5 párrafos, usando analogías cotidianas. Después, genera 3 preguntas de práctica con sus respuestas y una tabla comparativa de los puntos más importantes.\"",
-      "\"Actúa como profesor de economía. Resúmeme la teoría de juegos en 4 párrafos, incluye ejemplos simples como el dilema del prisionero y la carrera armamentista, y termina con una lista de 5 términos que debo memorizar.\"",
-      "\"Eres mi tutor de biología. Genera una hoja de estudio de 2 páginas sobre la fotosíntesis. Incluye: 1) definición breve, 2) etapas principales en formato de tabla, 3) 3 preguntas de verdadero/falso con explicación, 4) una analogía visual que pueda dibujar.\"",
-      "\"Imagina que soy un desarrollador junior y tú eres un ingeniero senior en Haskell. Mantén una conversación de 6 intercambios donde me expliques los conceptos de monads, functors y aplicativos, usando ejemplos de código y comparaciones con JavaScript.\""
-    ],
-    "topic": "Aprende cualquier tema 10x más rápido con prompts inteligentes",
-    "wordCount": 644
   }
 ]
