@@ -1,5 +1,28 @@
 [
   {
+    "slug": "2026-12-18-prompt-engineering-para-developers-trucos-que-no-conocias.html",
+    "title": "Prompt engineering para developers: trucos que no conocías",
+    "description": "Descubre técnicas avanzadas de prompt engineering para programadores, con ejemplos listos para copiar y una checklist práctica para mejorar tus resultados con IA.",
+    "date": "2026-12-18",
+    "tags": [
+      "prompt engineering",
+      "developers",
+      "IA"
+    ],
+    "readingTime": 5,
+    "category": "programacion",
+    "prompts": [
+      "\"\"\"PROYECTO: Sistema de reservas de salas.\n\nREQUISITOS:\n- API REST en Flask.\n- Persistencia en PostgreSQL.\n- Autenticación JWT.\n\nTAREA: Genera el endpoint /rooms que devuelva la lista de salas disponibles, con paginación.\n\nRESPUESTA:\"\"\"",
+      "# Genera una función en Python que calcule la distancia de Haversine entre dos coordenadas.\n# Comentario: la fórmula asume que la tierra es una esfera perfecta.\n\ndef haversine(lat1, lon1, lat2, lon2):\n    ...",
+      "# Ejemplo 1\nInput: \"Crear una clase User con atributos name y email.\"\nOutput: \"class User:\n    def __init__(self, name, email):\n        self.name = name\n        self.email = email\"\n\n# Ejemplo 2\nInput: \"Crear una clase Product con atributos id, name, price.\"\nOutput: \"class Product:\n    def __init__(self, id, name, price):\n        self.id = id\n        self.name = name\n        self.price = price\"\n\n# Tu petición\nInput: \"Crear una clase Order con atributos order_id, user_id, total.\"\nOutput:",
+      "1️⃣ Analiza el siguiente fragmento y enumera los problemas de legibilidad.\n2️⃣ Propón una lista de mejoras concretas.\n3️⃣ Reescribe el código aplicando esas mejoras.\n\n# Código original\ndef f(a,b):\n    if a>b:\n        return a-b\n    else:\n        return b-a",
+      "Eres un revisor de código senior con 10 años de experiencia en Node.js. Tu tarea es evaluar el siguiente pull request y proporcionar:\n- Comentarios de estilo.\n- Sugerencias de rendimiento.\n- Posibles bugs.\n\n# Pull request\n```js\nfunction sum(arr) {\n  let total = 0;\n  for(let i=0;i<arr.length;i++){\n    total+=arr[i];\n  }\n  return total;\n}\n```",
+      "# Genera tests en pytest para la función haversine definida antes.\n# Requisitos:\n- Al menos 3 casos de prueba.\n- Un caso con coordenadas idénticas (distancia 0).\n- Un caso con coordenadas antipodales (distancia máxima).",
+      "\"\"\"PROYECTO: API de gestión de tareas.\n\nENTORNO:\n- Python 3.10\n- Flask 2.2\n- SQLAlchemy 2.0\n- PostgreSQL 14\n\nREQUISITO:\nCrear el endpoint POST /tasks que acepte JSON con campos title (string), due_date (ISO 8601) y completed (boolean). Validar que title no esté vacío y que due_date sea una fecha futura. Guardar en la tabla tasks.\n\nINSTRUCCIONES:\n1️⃣ Genera el modelo SQLAlchemy.\n2️⃣ Genera el esquema de validación con marshmallow.\n3️⃣ Implementa la ruta Flask.\n4️⃣ Incluye manejo de errores y respuestas HTTP adecuadas.\n5️⃣ Proporciona ejemplos de petición y respuesta.\n\"\"\""
+    ],
+    "topic": "Prompt engineering para developers: trucos que no conocías"
+  },
+  {
     "slug": "2026-12-15-los-10-prompts-imprescindibles-para-expertos-en-marketing-di.html",
     "title": "Los 10 prompts imprescindibles para expertos en marketing digital",
     "description": "Descubre los 10 prompts que todo profesional del marketing debe dominar para crear copy, segmentar audiencias y optimizar campañas con IA.",
@@ -2115,26 +2138,5 @@
     ],
     "topic": "Los mejores prompts para escribir emails profesionales con IA",
     "wordCount": 716
-  },
-  {
-    "slug": "2026-08-23-construye-tu-propio-asistente-personal-con-chatgpt-y-prompts.html",
-    "title": "Construye tu propio asistente personal con ChatGPT y prompts",
-    "description": "Aprende paso a paso a crear un asistente personal con ChatGPT, diseñando prompts efectivos, integrándolo y personalizándolo para tus necesidades.",
-    "date": "2026-08-23",
-    "tags": [
-      "ChatGPT",
-      "asistente personal",
-      "prompt engineering"
-    ],
-    "readingTime": 4,
-    "category": "personal",
-    "prompts": [
-      "Actúa como un asistente de agenda personal. Cada vez que el usuario te pida programar una cita, responde con la fecha, hora y ubicación en formato JSON:\n{\n  \"evento\": \"Reunión de proyecto\",\n  \"fecha\": \"2026-09-15\",\n  \"hora\": \"10:00\",\n  \"lugar\": \"Sala 3\"\n}\nMantén un tono cordial y confirma siempre la información.",
-      "Eres un asistente que resume correos largos. Recibe el cuerpo del correo y devuelve un resumen de máximo 3 líneas, resaltando acciones a tomar. Usa viñetas si hay varios puntos.",
-      "Actúa como un buscador interno. Cuando el usuario solicite datos, responde con una breve explicación y una fuente fiable en formato markdown. Si no conoces la respuesta, indica que consultarás fuentes externas.",
-      "import openai, os\n\nopenai.api_key = os.getenv(\"OPENAI_API_KEY\")\n\ndef preguntar_asistente(prompt, user_input):\n    response = openai.ChatCompletion.create(\n        model=\"gpt-4o-mini\",\n        messages=[\n            {\"role\": \"system\", \"content\": prompt},\n            {\"role\": \"user\", \"content\": user_input}\n        ],\n        temperature=0.7\n    )\n    return response.choices[0].message.content.strip()"
-    ],
-    "topic": "Construye tu propio asistente personal con ChatGPT y prompts",
-    "wordCount": 613
   }
 ]
